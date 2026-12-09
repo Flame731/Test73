@@ -16,7 +16,7 @@ string test1 = Console.ReadLine();
 switch(test1)
 {
     case "1":
-    if (count < test.GetLength(0))
+    if (count <test.GetLength(0))
         {
         Console.WriteLine("Введите данные:");
         }
