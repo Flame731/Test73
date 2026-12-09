@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DZ SHarp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1f6a6fce086ef4072400ef8861206bfbba24d6af")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
 [assembly: System.Reflection.AssemblyProductAttribute("DZ SHarp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DZ SHarp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
