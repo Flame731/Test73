@@ -1,4 +1,7 @@
-﻿List<string> authors = new() { "Фрэнк Герберт", "Анджей Сапковский"};
+﻿Console.InputEncoding = System.Text.Encoding.UTF8;
+Console.OutputEncoding = System.Text.Encoding.UTF8;
+
+List<string> authors = new() { "Фрэнк Герберт", "Анджей Сапковский"};
 List<string> titles = new() { "Дюна", "Ведьмак"};
 List<string> years = new() { "1965", "1986"};
 List<string> isbns = new() { "18366", "0800"};
@@ -20,8 +23,23 @@ switch(input)
     break;
 
     case "2":
-    string search = Console.ReadLine();
-
+    Console.WriteLine("Введите автора, название или ISBN:");
+    string search = Console.ReadLine() ?? "";
+    bool found = false;
+    for (int i = 0; i < titles.Count; i++)
+{
+    if (authors[i].Contains(search, StringComparison.CurrentCultureIgnoreCase)||
+    titles[i].Contains(search, StringComparison.CurrentCultureIgnoreCase)||
+    isbns[i].Contains(search, StringComparison.CurrentCultureIgnoreCase))
+    {
+        Console.WriteLine($"Нашлась книга: {i+1} '{authors[i]}', {titles[i]} - {years[i]} год, ISBNS-{isbns[i]}");
+        found = true;
+    }
+}
+if (!found)
+            {
+            Console.WriteLine("Поиск не дал результат");
+            }
     break;
 
     case "3":
